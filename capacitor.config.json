@@ -1,0 +1,6 @@
+{
+  "appId": "com.southsinai.geotour",
+  "appName": "South Sinai GeoTour",
+  "webDir": "www",
+  "android": { "allowMixedContent": false }
+}
